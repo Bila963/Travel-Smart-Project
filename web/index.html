@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>TRAVEL SMART</title>
+    
+    <!-- Styles -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:500,700&display=swap&subset=latin-ext" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,600&display=swap&subset=latin-ext" rel="stylesheet">
+    <link href="css/bootstrap.css" rel="stylesheet">
+    <link href="css/fontawesome-all.css" rel="stylesheet">
+    <link href="css/swiper.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+	<link href="css/magnific-popup.css" rel="stylesheet">
+	<link href="css/styles.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="css/bootstrap.bundle.min.js"></script>
+	
+	<!-- Favicon  -->
+    <link rel="icon" href="images/favicon.png">
+</head>
+<body data-spy="scroll" data-target=".fixed-top">
+    
+    <!-- Preloader -->
+	<div class="spinner-wrapper">
+        <div class="spinner">
+            <div class="bounce1"></div>
+            <div class="bounce2"></div>
+            <div class="bounce3"></div>
+        </div>
+    </div>
+    
+    <!-- end of preloader -->
+    
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-md navbar-dark navbar-custom fixed-top" data-bs-theme="dark">
+      <div class="container-fluid">
+        <a class="navbar-brand logo-text page-scroll" href="index.html">TRAVEL SMART</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto ms-auto">
+            <!-- About Dropdown -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                ABOUT
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">COMPANY DESCRIPTION</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">COMPANY VALUES</a></li>
+              </ul>
+            </li>
+    
+            <!-- Trip Catalog Dropdown with Nested Dropdowns -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-bs-auto-close="outside" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                TRIP CATALOG
+              </a>
+              <ul class="dropdown-menu">
+                <!-- Tour Services Dropdown -->
+                <li class="dropend d-none d-md-block"> <!-- Dropend on larger screens -->
+                  <a class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown">Tour Services</a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">DESTINATIONS</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">TRANSPORTATION</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">ACCOMMODATION</a></li>
+                  </ul>
+                </li>
+                <li class="dropdown d-block d-md-none"> <!-- Regular dropdown for small screens -->
+                  <a class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown">Tour Services</a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">DESTINATIONS</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">TRANSPORTATION</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">ACCOMMODATION</a></li>
+                  </ul>
+                </li>
+                <li><hr class="dropdown-divider"></li>
+    
+                <!-- Sort by Country Dropdown -->
+                <li class="dropend d-none d-md-block"> <!-- Dropend on larger screens -->
+                  <a class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown">SORT BY COUNTRY</a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#gallery">NORTH AMERICA</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#gallery">SOUTH AMERICA</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#gallery">ASIA</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#gallery">EUROPE</a></li>
+                  </ul>
+                </li>
+                <li class="dropdown d-block d-md-none"> <!-- Regular dropdown for small screens -->
+                  <a class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown">SORT BY COUNTRY</a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#gallery">NORTH AMERICA</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#gallery">SOUTH AMERICA</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#gallery">ASIA</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#gallery">EUROPE</a></li>
+                  </ul>
+                </li>
+    
+                <li><hr class="dropdown-divider"></li>
+    
+                <!-- Sort by Activity Dropdown -->
+                <li class="dropend d-none d-md-block"> <!-- Dropend on larger screens -->
+                  <a class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown">SORT BY ACTIVITY</a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">FAMILY TOUR</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">ADVENTURE TOUR</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">LUXURY TOUR</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">CULTURAL TOUR</a></li>
+                  </ul>
+                </li>
+                <li class="dropdown d-block d-md-none"> <!-- Regular dropdown for small screens -->
+                  <a class="dropdown-item dropdown-toggle" href="#" data-bs-toggle="dropdown">SORT BY ACTIVITY</a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">FAMILY TOUR</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">ADVENTURE TOUR</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">LUXURY TOUR</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">CULTURAL TOUR</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+    
+            <!-- Contact Us Dropdown -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                CONTACT US
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">CONTACT INFORMATION</a></li>
+              </ul>
+            </li>
+    
+            <!-- Tour Review Dropdown -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                TOUR REVIEW
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">PACKAGE REVIEW</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">RATE TRIP</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">FEEDBACK</a></li>
+              </ul>
+            </li>
+          </ul>
+    
+          <!-- Search Form -->
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="SEARCH" aria-label="Search">
+            <button class="custom-btn btn-3"><span>SEARCH</span></button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!-- end of navbar -->
+
+
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="header-content">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="text-container">
+                            <h1><span>TRAVEL SMART</span></h1>
+                            <p class="p-heading p-large" id="js-rotating">TRAVEL TO YOUR DREAM DESTINATIONS WITH TRAVEL SMART</p>
+                            <a class="btn-solid-lg page-scroll" href="#gallery" data-aos="fade-up">DISCOVER</a>
+                        </div>
+                    </div> <!-- end of col -->
+                </div> <!-- end of row -->
+            </div> <!-- end of container -->
+        </div> <!-- end of header-content -->
+    </header> <!-- end of header -->
+    <!-- end of header -->
+
+    
+  <!-- gallery -->
+<section>
+
+  <div style="background-color: black; height: 890px;" id="gallery" data-aos="zoom-in">
+   <br><br>
+   <h1 style="color: whitesmoke; text-align: center; font-family: 'Times New Roman', Times, serif; font-weight: bold;">POPULER DESTINATIONS</h1><br><br>
+     
+  <ul class="gallery_box">
+    <li>
+      <a href=""><img src="./images/turkey.jpg" class="h-100">
+      <div class="box_data">
+        <span style="font-weight: bold;">TURKEY</span>
+      </div></a>
+    </li>
+      <li>
+      <a href=""><img src="./images/bali indonesia.jpg" class="h-100">
+      <div class="box_data">
+        <span style="font-weight: bold;">INDONESIA</span>
+      </div></a>
+    </li>
+      <li>
+      <a href=""><img src="./images/russia.jpg" class="h-100 w-100">
+      <div class="box_data">
+        <span style="font-weight: bold;">RUSSIA</span>
+      </div></a>
+    </li>
+        <li>
+      <a href=""><img src="./images/rocky-mountains-north-america.jpg" class="h-100">
+      <div class="box_data">
+        <span style="font-weight: bold;">NORTH AMERICA</span>
+      </div></a>
+    </li>
+        <li style="position: relative;top: -134px;">
+      <a href=""><img src="./images/fairy.jpg" class="h-100">
+      <div class="box_data">
+        <span style="font-weight: bold;">PAKISTAN</span>
+      </div></a>
+    </li>
+        <li>
+      <a href=""><img src="./images/south-america-landmarks.jpg" class="h-100">
+      <div class="box_data">
+        <span style="font-weight: bold;">SOUTH AMERICA</span>
+      </div></a>
+    </li>
+    
+  </ul>
+  
+</div>
+</section>
+
+<!-- Tour -->
+<section>
+
+<div class="container mx-auto mt-4" data-aos="zoom-in">
+ 
+  <br><h1 style="color: whitesmoke; text-align: center; font-family: 'Times New Roman', Times, serif; font-weight: bold;">BOOK YOUR TOUR</h1><br>
+
+  <div class="row">
+    
+    <div class="col-md-4">
+      <div class="card" style="width: 18rem;">
+  <img src="./images/HUNZA-VALLEY-1.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Hunza Valley Tour</h5>
+        <h6 class="card-subtitle mb-2 text-muted">7 Days Tour [1500$ Per Person]</h6>
+    <p class="card-text">Services: &#x26AC;River Rafting &#x26AC;Bonfire &#x26AC;DSLR Photography &#x26AC;Tour Guide <br> &#x26AC;Jeep Ride for Saif ul Malook </p>
+       <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+  </div>
+  </div>
+    </div>    
+       
+    <div class="col-md-4">
+<div class="card" style="width: 18rem;">
+  <img src="./images/Churna-Island-3500.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Churna Island</h5>
+        <h6 class="card-subtitle mb-2 text-muted">1 Days Tour [400$ Per Person]</h6>
+    <p class="card-text">Services: &#x26AC;Sonhera Beach &#x26AC;Free Diving &#x26AC;Tour Guide &#x26AC;Snorkeling &#x26AC;Boat Ride to Churna Island</p>
+    <a href="" class="btn  mr-2"><i class="fas fa-link"></i>Book Now</a>
+  </div>
+  </div>
+    </div>    
+     
+    <div class="col-md-4">
+<div class="card" style="width: 18rem;">
+  <img src="./images/CHINA-border-1.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Khunzerab Pass</h5>
+        <h6 class="card-subtitle mb-2 text-muted">5 Days Tour [1000$ Per Person]</h6>
+    <p class="card-text">Services: &#x26AC; &#x26AC;Bonfire &#x26AC;DSLR Photography &#x26AC;Tour Guide <br> &#x26AC;Jeep Ride for China Border</p>
+    <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+  </div>
+  </div>
+  </div>
+    
+    <div class="col-md-4">
+      <div class="card" style="width: 18rem;">
+  <img src="./images/moola-chotok-trip-3.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Moola Chotok</h5>
+        <h6 class="card-subtitle mb-2 text-muted">2 Days Tour [800$ Per Person]</h6>
+    <p class="card-text">Services: &#x26AC;Trekking &#x26AC;Camping &#x26AC;Tour Guide &#x26AC;First Aid Kit &#x26AC;Water Falls In Moola Chotok</p>
+       <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+  </div>
+  </div>
+    </div>    
+     
+    <div class="col-md-4">
+<div class="card" style="width: 18rem;">
+  <img src="./images/NEELUM-VALLEY-1.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Neelum Valley</h5>
+        <h6 class="card-subtitle mb-2 text-muted">9 Days Tour [1100$ Per Person]</h6>
+    <p class="card-text">Services: &#x26AC;Dhani Waterfall &#x26AC;Jeep Ride &#x26AC;Tour Guide &#x26AC;Kashmir Waterfall &#x26AC;Ratti Gali Lake</p>
+    <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+  </div>
+  </div>
+    </div>    
+     
+    <div class="col-md-4">
+<div class="card" style="width: 18rem;">
+  <img src="./images/Kund Malir.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Kund Malir Trip</h5>
+        <h6 class="card-subtitle mb-2 text-muted">1 Days Tour [500$ Per Person]</h6>
+    <p class="card-text">Services: &#x26AC;Mountain Hiking  &#x26AC;Mineral Water (Unlimited) &#x26AC;Mud Volcano (Not allowed) </p>
+    <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+  </div>
+  </div>
+  </div>
+    
+ 
+</div>
+</section>
+
+<!-- Transportation -->
+<section id="tabs" class="project-tab" data-aos="zoom-in" style="height: 850px;">
+
+  <br><h1 style="color: whitesmoke; text-align: center; font-family: 'Times New Roman', Times, serif; font-weight: bold;">TRANSPORTAION</h1><br>
+  
+  <div class="container">
+      <div class="row">
+          <div class="col-md-12">
+              <nav>
+                  <div class="nav nav-tabs nav-fill" id="nav-tab" role="tablist">
+                      <a class="nav-item nav-link active" id="nav-home-tab" data-toggle="tab" href="#air" role="tab" aria-controls="nav-home" aria-selected="true">By-Air</a>
+                      
+                      <a class="nav-item nav-link" id="nav-profile-tab" data-toggle="tab" href="#cars" role="tab" aria-controls="nav-profile" aria-selected="false">Cars</a>
+              
+                      <a class="nav-item nav-link" id="nav-contact-tab" data-toggle="tab" href="#bus" role="tab" aria-controls="nav-contact" aria-selected="false">Buses</a>
+                  </div>
+              </nav>
+          </div>
+      </div>
+  </div>
+
+
+<div class="tab-content" data-aos="fade-up" data-aos-delay="300">
+
+  <div class="tab-pane fade active show " id="air">
+
+    <div class="row gy-5">
+
+      <div class="tab-header text-center">
+        <p style="font-size: large; font-weight: bold;"></p>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card" style="width: 18rem;">
+        <img src="./images/bahrain to lhr.jpg" class="card-img-top" alt="...">
+       <div class="card-body">
+        <h5 class="card-title">Fly Bahrain To Lahore</h5>
+          <h6 class="card-subtitle mb-2 text-muted">350$ Ticket Price</h6>
+       <p class="card-text">&#10004; 40kg Baggage Allowance <br> &#10004; Unlimited Drinks <br> &#10004; Food Included </p>
+         <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+      </div>
+      </div>
+    </div>    
+       
+      <div class="col-md-4">
+    <div class="card" style="width: 18rem;">
+    <img src="./images/pak to makkah.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Fly Pakistan To Jeddah</h5>
+          <h6 class="card-subtitle mb-2 text-muted">450$ Ticket Price</h6>
+      <p class="card-text">&#10004; 50kg Baggage Allowance <br> &#10004; Unlimited Drinks <br> &#10004; Food Included</p>
+      <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+    </div>
+    </div>
+      </div> 
+
+    <div class="col-md-4">
+        <div class="card" style="width: 18rem;">
+        <img src="./images/sialkot to muscat.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Fly Sialkot To Muscat</h5>
+              <h6 class="card-subtitle mb-2 text-muted">400$ Ticket Price</h6>
+          <p class="card-text">&#10004; 50kg Baggage Allowance <br> &#10004; Unlimited Drinks <br> &#10004; Food Included</p>
+          <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+        </div>
+        </div>
+    </div>    
+       
+    
+  </div>
+
+</div>
+
+  <div class="tab-pane fade " id="cars">
+
+    <div class="row gy-5">
+
+      <div class="tab-header text-center">
+        <p style="font-size: large; font-weight: bold;"></p>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card" style="width: 18rem;">
+        <img src="./images/Toyota-Prado-2023-Price-in-Pakistan.png" class="card-img-top" alt="...">
+       <div class="card-body"><br><br>
+        <h5 class="card-title">Land Cruiser V8</h5>
+          <h6 class="card-subtitle mb-2 text-muted">400$ Per Day</h6>
+       <p class="card-text">&#10004; AC <br> &#10004; Safety: Air Bags <br> &#10004; Transmission: Auto <br> &#10004; Seating Capacity: 7 Person </p>
+         <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+      </div>
+      </div>
+    </div>    
+       
+      <div class="col-md-4">
+    <div class="card" style="width: 18rem;">
+    <img src="./images/Honda-BRV-at-rent.png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Honda BR-V</h5>
+          <h6 class="card-subtitle mb-2 text-muted">290$ Per Day</h6>
+      <p class="card-text">&#10004; AC <br> &#10004; Safety: Air Bags <br> &#10004; Transmission: Manual <br> &#10004; Seating Capacity: 7 Person</p>
+      <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+    </div>
+    </div>
+      </div>    
+       
+      <div class="col-md-4">
+    <div class="card" style="width: 18rem;">
+    <img src="./images/Audi-A6-at-rent.png" class="card-img-top" alt="...">
+    <div class="card-body"><br><br>
+      <h5 class="card-title">Audi A6</h5>
+          <h6 class="card-subtitle mb-2 text-muted">240$ Per Day</h6>
+      <p class="card-text">&#10004; AC <br> &#10004; Safety: Air Bags <br> &#10004; Engine Size: 1.3cc <br> &#10004; Transmission: Auto <br> &#10004; Seating Capacity: 5 Person</p>
+      <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+    </div>
+    </div>
+    </div>
+  
+   </div>
+
+  </div>
+
+  <div class="tab-pane fade " id="bus">
+
+    <div class="row gy-5">
+
+      <div class="tab-header text-center">
+        <p style="font-size: large; font-weight: bold;"></p>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card" style="width: 18rem;">
+        <img src="./images/Hiace-Van-at-rent.png" class="card-img-top" alt="...">
+       <div class="card-body"><br><br><br>
+        <h5 class="card-title">Hiace Van</h5>
+          <h6 class="card-subtitle mb-2 text-muted">300$ Per Day</h6>
+       <p class="card-text">&#10004; Van With AC <br> &#10004; With Driver <br> &#10004; Transmission: Auto <br> &#10004; Seating Capacity: 13 Person </p>
+         <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+      </div>
+      </div>
+    </div>    
+       
+      <div class="col-md-4">
+    <div class="card" style="width: 18rem;">
+    <img src="./images/Rent-a-coaster-for-your-trip.png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Toyota Coaster</h5>
+          <h6 class="card-subtitle mb-2 text-muted">400$ Per Day</h6>
+      <p class="card-text">&#10004; Coaster With AC <br> &#10004; With Driver <br> &#10004; Transmission: Auto <br> &#10004; Seating Capacity: 27 Person</p>
+      <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+    </div>
+    </div>
+      </div> 
+
+    <div class="col-md-4">
+        <div class="card" style="width: 18rem;">
+        <img src="./images/saloon-coaster-1_1-removebg-preview.jpg" class="card-img-top" alt="...">
+        <div class="card-body"><br><br><br><br>
+          <h5 class="card-title">Saloon Coaster</h5>
+              <h6 class="card-subtitle mb-2 text-muted">410$ Per Day</h6>
+          <p class="card-text">&#10004; Coaster With AC <br> &#10004; With Driver <br> &#10004; Transmission: Auto <br> &#10004; Seating Capacity: 30 Person</p>
+          <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+        </div>
+        </div>
+    </div>    
+       
+    
+  </div>
+  </div>
+
+
+</section>
+
+<!-- Accomodation -->
+<section>
+
+  <div class="container mx-auto mt-4" data-aos="zoom-in">
+   
+    <br><h1 style="color: whitesmoke; text-align: center; font-family: 'Times New Roman', Times, serif; font-weight: bold;">ACCOMODATION</h1><br>
+  
+    <div class="row">
+      
+      <div class="col-md-4">
+        <div class="card" style="width: 18rem;">
+    <img src="./images/gulber premier inn.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Premier Inn Hotel</h5>
+          <h6 class="card-subtitle mb-2 text-muted">200$ One Day</h6>
+      <p class="card-text">Details: <br> &#x26AC; Luxury Room <br> &#x26AC; Free Wifi <br> &#x26AC; Room With Ac  <br> &#x26AC; Massager Sofa </p>
+         <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+    </div>
+    </div>
+      </div>    
+         
+      <div class="col-md-4">
+  <div class="card" style="width: 18rem;">
+    <img src="./images/ocean walk.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Ocean Walk Appartment</h5>
+          <h6 class="card-subtitle mb-2 text-muted">500$ One Day</h6>
+      <p class="card-text">Details: <br> &#x26AC; Luxury Appartment <br> &#x26AC; Free Wifi <br> &#x26AC; 2 Rooms With Kitchen  <br> &#x26AC; Ocean Sight Balcony </p>
+      <a href="" class="btn  mr-2"><i class="fas fa-link"></i>Book Now</a>
+    </div>
+    </div>
+      </div>    
+       
+      <div class="col-md-4">
+  <div class="card" style="width: 18rem;">
+    <img src="./images/capung villa.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Capung Villa</h5>
+          <h6 class="card-subtitle mb-2 text-muted">800$ One Day</h6>
+      <p class="card-text">Details: <br> &#x26AC; Gym And Cinema <br> &#x26AC; Basement Playing Area <br> &#x26AC; 5 Rooms With Kitchen <br> &#x26AC; Swimming Pool </p>
+      <a href="" class="btn mr-2"><i class="fas fa-link"></i>Book Now</a>
+    </div>
+    </div>
+    </div>
+      
+   
+  </div>
+  </section>
+
+<!-- Review -->
+<section class="testimonial-section" >
+  <div class="container">
+    <div class="testimonials" data-aos="zoom-in">
+      <div class="testimonial-inner">
+        <h2>REVIEWS</h2>
+        <div class="row mt-3">
+          <div class="col-xl-4 col-md-6 col-12">
+            <div class="testimonial">
+              <img
+                src="./images/img1 (1).jpeg"
+                alt="pic"
+                class="img-fluid"
+              />
+              <div class="name">John Waddrob</div>
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>
+                Had an amazing experience! The trip was well-organized, and every detail was taken care of. Can't wait for my next adventure with them!
+              </p>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-md-6 col-12 mt-lg-0 mt-3">
+            <div class="testimonial" data-aos="zoom-in">
+              <img
+                src="./images/img1 (2).jpeg"
+                alt="pic"
+                class="img-fluid"
+              />
+              <div class="name">Aleena John</div>
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+              </div>
+              <p>
+                The best vacation I've ever had! From the accommodations to the excursions, everything exceeded my expectations. Highly recommend!
+              </p>
+            </div>
+          </div>
+
+          <div class="col-xl-4 col-md-6 col-12 mt-xl-0 mt-3">
+            <div class="testimonial" data-aos="zoom-in">
+              <img
+                src="./images/img1 (3).jpeg"
+                alt="pic"
+                class="img-fluid"
+              />
+              <div class="name">Buttler Kus</div>
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p>
+                "Outstanding service and seamless travel arrangements. The guides were knowledgeable, and the destinations were breathtaking. "
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section data-aos="zoom-in" id="abouttt">
+
+  <div class="center-vertical" style="background-color: black;" >
+    <div class="about-us-section ">
+      <h1 class="text-head" style="color: white; text-align: center;">
+        KNOW MORE ABOUT US
+      </h1> <br>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+                    <div class="img-head">
+                        <img src="./images/abt.jpeg" alt="">
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    
+                    <div class="break-small mb-2"></div>
+                    <p class="text-para">
+                        Our travel website is your trusted companion for exploring the world. Whether you're booking
+                        flights, hotels, or curated experiences, we make planning seamless and enjoyable. With
+                        personalized recommendations, expert travel tips, and real-time updates, we ensure every
+                        trip is smooth and memorable.
+                        From weekend getaways to global adventures, our platform offers everything you need for an
+                        unforgettable travel experience.
+                    </p>
+                    <div class="row">
+                        <div class="col-12 col-md-4 mb-2 mb-md-0">
+                            <div class="box">
+                                <i class="fa fa-users mb-3"></i>
+                                <h4 class="mb-0" style="color: white;">
+                                    TOTAL CLIENTS
+                                </h4>
+                                <p class="mb-0">9999</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4 mb-2 mb-md-0">
+                            <div class="box">
+                                <i class="fa fa-users mb-3"></i>
+                                <h4 class="mb-0" style="color: white;">
+                                    WORKING YEARS
+                                </h4>
+                                <p class="mb-0">3 YEARS</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4 mb-2 mb-md-0">
+                            <div class="box">
+                                <i class="fa fa-users mb-3"></i>
+                                <h4 class="mb-0" style="color: white;">
+                                    TOUR DONE
+                                </h4>
+                                <p class="mb-0">630</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+</div>
+
+</section>
+
+<!-- Feedback -->
+<section class="feedback-section" data-aos="zoom-in" id="feedbackkk">
+  <div class="container">
+    <div class="row">
+      <div class="heading1">
+        <h1 style="font-family: 'Times New Roman', Times, serif; color: white; font-weight: bold;">FEEDBACK</h1>
+      </div>
+      <div class="col-md-12">
+        <form id="feedback-form">
+          <div class="form-group">
+            <label for="name" data-aos="zoom-in" style="color: white;">Name</label>
+            <input type="text" id="name" class="form-control" data-aos="zoom-in" required>
+          </div>
+          <div class="form-group">
+            <label for="email" data-aos="zoom-in" style="color: white;">Email</label>
+            <input type="email" id="email" class="form-control" data-aos="zoom-in" required>
+          </div>
+          <div class="form-group">
+            <label for="rating"  style="color: white;">Rating (1-5)</label>
+            <select id="rating" class="form-control"  required>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="feedback"   style="color: white;">Feedback</label>
+            <textarea id="feedback" class="form-control"   required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary"    style="color: white;">Submit Feedback</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section data-aos="zoom-in" id="contacttt">
+
+  <div class="conform">
+    <form class="form1">
+        <h1 data-aos="zoom-in" style="color: white; font-family: 'Times New Roman', Times, serif; font-weight: bold;">Contact Us</h1>
+        <label data-aos="zoom-in" class="lb" for="name" style="color: white;">Name:</label>
+        <input data-aos="zoom-in" class="inp" type="text" id="name" name="name"><br>
+        <label data-aos="zoom-in" class="lb" for="email" style="color: white;">Email:</label>
+        <input  class="inp" type="email" id="email" name="email"><br>
+        <label  class="lb" for="message" style="color: white;">Message:</label>
+        <textarea class="txtarea" id="message" name="message"></textarea><br>
+        <input  class="inp1" type="submit" value="Send">
+    </form>
+</div>
+</section>
+
+
+<!-- Footer -->
+<section data-aos="zoom-in">
+  <footer class="bg-dark text-light py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <h3 style="font-family: 'Times New Roman', Times, serif; color: white;">TravelSmart</h3>
+                <p>Embark on unforgettable adventures with our curated travel experiences</p>
+                <p>01234567890</p>
+                <p>example@gmail.com</p>
+            </div>
+            <div class="col col-lg-4">
+                <h4 style="font-family: 'Times New Roman', Times, serif; color: white;">TRIP CATALOG</h4>
+                <ul class="list-unstyled">
+                    <li><a href="" class="text-decoration-none text-light">Hotel</a></li>
+                    <li><a href="" class="text-decoration-none text-light">Transportation</a></li>
+                    <li><a href="" class="text-decoration-none text-light">Destination</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h4 style="font-family: 'Times New Roman', Times, serif; color: white;">TOUR REVIEW</h4>
+                <ul  class="list-unstyled">
+                    <li><a href="" class="text-decoration-none text-light">Rate Trip</a></li>
+                    <li><a href="" class="text-decoration-none text-light">Package Review</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h4 style="font-family: 'Times New Roman', Times, serif; color: white;">MORE</h4>
+                <ul  class="list-unstyled">
+                    <li><a href="#abouttt" class="text-decoration-none text-light">About Us</a></li>
+                    <li><a href="#contacttt" class="text-decoration-none text-light">Contact Us</a></li>
+                    <li><a href="#feedbackkk" class="text-decoration-none text-light">Feedback</a></li>
+                </ul>
+            </div>
+            <div class="col col-lg-3 text-lg-end">
+                <h4 style="font-family: 'Times New Roman', Times, serif; color: white;">Social Media Icon</h4>
+                <div>
+                    <a href="" class="text-decoration-none text-light"><i class="bi bi-instagram fs-2 me-3"></i></a>
+                    <a href="" class="text-decoration-none text-light"><i class="bi bi-facebook fs-2 me-3"></i></a>
+                    <a href="" class="text-decoration-none text-light"><i class="bi bi-twitter fs-2 me-3"></i></a>
+                    <a href="" class="text-decoration-none text-light"><i class="bi bi-google fs-2 "></i></a>
+
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="d-flex justify-content-center">
+        <p>Copyright &copy;2024 All right reserved by Travel Smart </p>
+    </div>
+    </div>
+</footer>
+</section>
+
+
+
+
+    	
+    <!-- Scripts -->
+    <script src="js/jquery.min.js"></script> <!-- jQuery for Bootstrap's JavaScript plugins -->
+    <script src="js/popper.min.js"></script> <!-- Popper tooltip library for Bootstrap -->
+    <script src="js/bootstrap.min.js"></script> <!-- Bootstrap framework -->
+    <script src="js/jquery.easing.min.js"></script> <!-- jQuery Easing for smooth scrolling between anchors -->
+    <script src="js/swiper.min.js"></script> <!-- Swiper for image and text sliders -->
+    <script src="js/jquery.magnific-popup.js"></script> <!-- Magnific Popup for lightboxes -->
+    <script src="js/morphext.min.js"></script> <!-- Morphtext rotating text in the header -->
+    <script src="js/isotope.pkgd.min.js"></script> <!-- Isotope for filter -->
+    <script src="js/validator.min.js"></script> <!-- Validator.js - Bootstrap plugin that validates forms -->
+    <script src="js/scripts.js"></script> <!-- Custom scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  
+
+  <script>
+    AOS.init({
+      offset: 200,
+      duration: 500,
+    });
+  </script>
+
+
+</body>
+</html>
